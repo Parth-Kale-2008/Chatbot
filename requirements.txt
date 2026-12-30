@@ -1,0 +1,9 @@
+flask
+gunicorn
+langgraph
+langchain-core
+langchain-groq
+tiktoken
+python-dotenv
+rich
+typing_extensions
