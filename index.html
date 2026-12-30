@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Groq AI Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <h1>AI ASSISTANT</h1>
+        <small><span class="dot"></span> Online · GPT-OSS-20B</small>
+      </div>
+      <button id="newChat" type="button">New chat</button>
+    </header>
+
+    <section id="chat" aria-live="polite"></section>
+
+    <form id="form">
+      <textarea id="input" rows="1" placeholder="Ask anything..." aria-label="Message"></textarea>
+      <button id="send">Send</button>
+    </form>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
